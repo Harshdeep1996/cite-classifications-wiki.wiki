@@ -56,3 +56,5 @@ This script breaks the dictionary structure shown above into different columns. 
 The script also converts the parquet file into csv file so that one can use Pandas to experiment on the dataset.
 
 ### The notebook which sanitizes our work:
+
+- The description of this notebook will be `updated soon`.
