@@ -1,0 +1,19 @@
+- Once the user has setup the environment mentioned in the previous document, then you can run the following scripts using the following command:
+
+## Run _get_data_, _get_generic_tmpl_
+
+```
+PYSPARK_PYTHON=/home/harshdee/.conda/envs/nltk_env/bin/python spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --conf spark.executorEnv.PYTHON_EGG_CACHE="./.python-eggs/" --conf spark.executorEnv.PYTHON_EGG_DIR="./.python-eggs/" --conf spark.driverEnv.PYTHON_EGG_CACHE="./.python-eggs/" --conf spark.driverEnv.PYTHON_EGG_DIR="./.python-eggs/" --conf spark.yarn.appMasterEnv.NLTK_DATA=./ --conf spark.executorEnv.NLTK_DATA=./ --archives nltk_env.zip#NLTK,tokenizers.zip#tokenizers,taggers.zip#taggers --py-files helpers.py,const.py --packages com.databricks:spark-xml_2.10:0.3.5 get_generic_tmpl.py
+```
+
+## Run _get_citation_keys_
+
+```
+spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 get_citation_keys.py
+```
+
+## Run _get_test_data_
+
+```
+spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 get_test_data.py
+```
