@@ -17,3 +17,9 @@ spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-mem
 ```
 spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 get_test_data.py
 ```
+
+## Run features/filter_contents
+
+```
+spark-submit --master yarn --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 filter_contents.py
+```
