@@ -29,3 +29,9 @@ spark-submit --master yarn --driver-memory 32G --num-executors 40 --executor-mem
 ```
 PYSPARK_DRIVER_PYTHON=`which python` PYSPARK_PYTHON=./NLTK/nltk_env/bin/python spark-submit --master yarn  --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2 --conf spark.yarn.appMasterEnv.PYSPARK_PYTHON=./NLTK/nltk_env/bin/python --conf spark.executorEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.executorEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.driverEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.driverEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.yarn.appMasterEnv.NLTK_DATA=./ --conf spark.executorEnv.NLTK_DATA=./ --archives nltk_env.zip#NLTK,tokenizers.zip#tokenizers,taggers.zip#taggers --py-files helpers.py,const.py --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 extract_nlp_features.py
 ```
+
+## Run features/get_dataset_features
+
+```
+spark-submit --master yarn  --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2  --conf spark.executorEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.executorEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.driverEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.driverEnv.PYTHON_EGG_DIR="/tmp/"  --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 get_dataset_features.py
+```
