@@ -2,6 +2,8 @@
 
 - Since, we are using external libraries such as `NLTK` for feature processing we will need to set up a conda environment and install the external packages which we are using in our project.
 
+- The spark version used was 1.6 with Hadoop version 2.3 with Python 2.7
+
 ```
 $ conda create -n nltk_env --copy -y -q python=2.7.5 nltk pip
 ```
