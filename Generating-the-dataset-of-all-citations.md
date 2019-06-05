@@ -55,11 +55,6 @@ This script breaks the dictionary structure shown above into different columns. 
 
 The script also converts the parquet file into csv file so that one can use Pandas to experiment on the dataset.
 
-### The notebook which sanitizes our work:
-
-- The description of this notebook will be `updated soon`.
-
-
 ### How do you run the test harness?
 
 1. To run the tests: `python -m unittest tests.<name_of_the_test_script>`
