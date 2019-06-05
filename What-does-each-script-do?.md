@@ -62,7 +62,5 @@ The script also converts the parquet file into csv file so that one can use Pand
 
 ### How do you run the test harness?
 
-**To run existing code:**
-
 1. To run the tests: `python -m unittest tests.<name_of_the_test_script>`
 2. All the constant values would be contained in `scripts/const.py` and all the helper functions in `scripts/helpers.py`
