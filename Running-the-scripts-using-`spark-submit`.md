@@ -1,4 +1,4 @@
-- Once the user has setup the environment mentioned in the previous document, then you can run the following scripts using the following command:
+- Once the user has setup the environment as mentioned in **Setting up the environment** document, then you can run the following scripts using the following command:
 
 ## Run `get_data`, `get_generic_tmpl`
 
