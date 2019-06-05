@@ -27,3 +27,9 @@ $ cp -r ~/.local/lib ~/.conda/envs/nltk_env/
 $ cd ~/.conda/envs
 $ zip -r ../../nltk_env.zip nltk_env
 ```
+
+- For installing any custom/forked libraries from the [libraries](https://github.com/Harshdeep1996/cite-classifications-wiki/tree/master/libraries) folder - go inside the folder of the specific library and do the following:
+
+```
+$ python setup.py install --user
+```
