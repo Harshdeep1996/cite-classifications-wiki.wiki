@@ -1,5 +1,7 @@
 - Once the user has setup the environment as mentioned in **Setting up the environment** document, then you can run the following scripts using the following command:
 
+- Other links for reference are: https://henning.kropponline.de/2016/09/17/running-pyspark-with-virtualenv/
+
 ## Run `get_data`, `get_generic_tmpl`
 
 ```
