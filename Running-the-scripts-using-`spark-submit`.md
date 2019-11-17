@@ -12,6 +12,13 @@ PYSPARK_PYTHON=/home/harshdee/.conda/envs/nltk_env/bin/python spark-submit --mas
 spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 get_citation_keys.py
 ```
 
+## Run `get_selected_newspapers`
+
+```
+PYSPARK_PYTHON=./ENV_1/env_1/bin/python spark-submit --conf spark.yarn.appMasterEnv.PYSPARK_PYTHON=./ENV_1/env_1/bin/python --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
+```
+
+
 ## Run `get_test_data`
 
 ```
