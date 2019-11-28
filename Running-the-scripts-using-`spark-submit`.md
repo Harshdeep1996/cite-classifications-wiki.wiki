@@ -17,7 +17,7 @@ spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-mem
 ## Run `get_selected_newspapers`
 
 ```
-PYSPARK_PYTHON=./ENV_1/env_1/bin/python spark-submit --conf spark.yarn.appMasterEnv.PYSPARK_PYTHON=./ENV_1/env_1/bin/python --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
+PYSPARK_PYTHON=/home/harshdee/env_1/bin/python spark-submit --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
 ```
 
 
