@@ -1,0 +1,29 @@
+| Title  | Description  |
+|---|---|
+| Type of citation  | the type of the citation for e.g. cite news, cite web  |
+| Page title | title of the page containing the citation  |
+| Revision Id | id of the revision of the page |
+| Revision Parent Id | parent id of the revision of the page |
+| Chapter | chapter from which citation comes from, mainly for books |
+| Publisher Name | name of the publisher which published the citation linked |
+| Format  | format of the document in which the citation link was presented  |
+| Degree  | degree qualification received for the given thesis or dissertation  |
+| Title  |  title of the citation |
+| URL | url where the citation can be found  |
+| Series  | mainly for books which tells the series of the citation linked  |
+| Authors  | authors of the citationID   |
+| List  | list of identifiers which describe the citation |
+| Encyclopedia | encyclopedia where the citation was linked to |
+| Access | the date when the resource linked was fetched to the page |
+| Title type | the type of the item which was cited, for e.g. Phd Thesis |
+| Sections | sections of the wikipedia page in which the citation was found |
+| Date  | date when the article linked to citation was published |
+| Publication  | city in which the publication was done for the linked citation |
+| Edition | the edition of the publication |
+| Pages | a range of pages in the source that supports the citation |
+| Volume | for a publication which is published in several volumes |
+| Periodical | what periodical the citation linked was published in, mainly for newspapers  |
+| Issue  | the citation source is one of a series that is published periodically |
+| Chron  | period to which the source is associated  |
+| City | city in which the citation source is related to or published |
+| Series Number | mainly for shows which depict the season number |
