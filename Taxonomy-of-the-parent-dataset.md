@@ -1,4 +1,4 @@
-This page contains the columns which are contained inside the larger dataset containing 23.80 million citations. For each column -- the title and a description (as to what is in the column) is given below. Citations which do not have a certain column value are replaced with **null** values.
+This page contains the columns which are contained inside the larger dataset containing 23.80 million citations. For each column -- the title and a description (as to what is in the column) is given below. Citations which do not have a certain column value are replaced with **null** values. A total of 27 keys are present in the dataset.
 
 | Title  | Description  |
 |---|---|
