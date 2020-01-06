@@ -5,7 +5,7 @@
 ## Run `get_data`, `get_generic_tmpl`
 
 ```
-PYSPARK_PYTHON=/home/harshdee/.conda/envs/nltk_env/bin/python spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --conf spark.executorEnv.PYTHON_EGG_CACHE="./.python-eggs/" --conf spark.executorEnv.PYTHON_EGG_DIR="./.python-eggs/" --conf spark.driverEnv.PYTHON_EGG_CACHE="./.python-eggs/" --conf spark.driverEnv.PYTHON_EGG_DIR="./.python-eggs/" --conf spark.yarn.appMasterEnv.NLTK_DATA=./ --conf spark.executorEnv.NLTK_DATA=./ --archives nltk_env.zip#NLTK,tokenizers.zip#tokenizers,taggers.zip#taggers --py-files helpers.py,const.py --packages com.databricks:spark-xml_2.10:0.3.5 get_generic_tmpl.py
+PYSPARK_PYTHON=<path-to-home-directory>/.conda/envs/nltk_env/bin/python spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --conf spark.executorEnv.PYTHON_EGG_CACHE="./.python-eggs/" --conf spark.executorEnv.PYTHON_EGG_DIR="./.python-eggs/" --conf spark.driverEnv.PYTHON_EGG_CACHE="./.python-eggs/" --conf spark.driverEnv.PYTHON_EGG_DIR="./.python-eggs/" --conf spark.yarn.appMasterEnv.NLTK_DATA=./ --conf spark.executorEnv.NLTK_DATA=./ --archives nltk_env.zip#NLTK,tokenizers.zip#tokenizers,taggers.zip#taggers --py-files helpers.py,const.py --packages com.databricks:spark-xml_2.10:0.3.5 get_generic_tmpl.py
 ```
 
 ## Run `get_citation_keys`
@@ -17,7 +17,7 @@ spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-mem
 ## Run `get_selected_newspapers`
 
 ```
-PYSPARK_PYTHON=/home/harshdee/env_1/bin/python spark-submit --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
+PYSPARK_PYTHON=<path-to-python-in-environment> spark-submit --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
 ```
 
 
@@ -36,7 +36,7 @@ spark-submit --master yarn --driver-memory 32G --num-executors 40 --executor-mem
 ## Run `features/extract_nlp_features`
 
 ```
-PYSPARK_DRIVER_PYTHON=`which python` PYSPARK_PYTHON=./NLTK/nltk_env/bin/python spark-submit --master yarn  --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2 --conf spark.yarn.appMasterEnv.PYSPARK_PYTHON=./NLTK/nltk_env/bin/python --conf spark.executorEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.executorEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.driverEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.driverEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.yarn.appMasterEnv.NLTK_DATA=./ --conf spark.executorEnv.NLTK_DATA=./ --archives nltk_env.zip#NLTK,tokenizers.zip#tokenizers,taggers.zip#taggers --py-files helpers.py,const.py --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 extract_nlp_features.py
+PYSPARK_DRIVER_PYTHON=`which python` PYSPARK_PYTHON=<path-to-python-in-environment> spark-submit --master yarn  --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2 --conf spark.yarn.appMasterEnv.PYSPARK_PYTHON=<path-to-python-in-environment>--conf spark.executorEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.executorEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.driverEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.driverEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.yarn.appMasterEnv.NLTK_DATA=./ --conf spark.executorEnv.NLTK_DATA=./ --archives nltk_env.zip#NLTK,tokenizers.zip#tokenizers,taggers.zip#taggers --py-files helpers.py,const.py --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 extract_nlp_features.py
 ```
 
 ## Run `features/get_dataset_features`
