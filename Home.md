@@ -8,5 +8,5 @@ In case one has issues working with the repository, please go through the follow
 
 4. [Extracting features of the dataset](https://github.com/Harshdeep1996/cite-classifications-wiki/wiki/Extracting-the-features-for-all-citations) - This page lets you go script by script in ordered sequence as to which script does what which helps you to extract the features.
 
-Once the dataset is generated and features are extracted, you can execute the models such as Random Forest and Neural Networks which are in the [notebooks/models](https://github.com/Harshdeep1996/cite-classifications-wiki/tree/master/notebooks/models) path.
+Once the dataset is generated and features are extracted, you can execute the models such as Random Forest and Neural Networks which are in the [notebooks/](https://github.com/Harshdeep1996/cite-classifications-wiki/tree/master/notebooks/) path.
 
