@@ -29,3 +29,6 @@ This page contains the columns which are contained inside the larger dataset con
 | Chron  | period to which the source is associated  |
 | City | city in which the citation source is related to or published |
 | Series Number | mainly for shows which depict the season number |
+| updated_identifier  | The top three identifiers from the metadata file (if they exist) and if they have a suitable confidence score |
+| metadata | Metadata file name which is extracted from CrossRef and can be used to get additional data |
+| conf_score | Confidence scores associated with the updated identifiers |
