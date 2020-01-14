@@ -1,4 +1,4 @@
-This page contains the columns which are contained inside the larger dataset containing 23.80 million citations. For each column -- the title and a description (as to what is in the column) is given below. Citations which do not have a certain column value are replaced with **null** values. A total of **30 keys** are present in the dataset -- with three new keys added after the post lookup step: `updated_identifier`, `metadata`, `conf_score`.
+This page contains the columns which are contained inside the larger dataset containing 23.80 million citations. For each column -- the title and a description (as to what is in the column) is given below. Citations which do not have a certain column value are replaced with **null** values. A total of **30 keys** are present in the dataset -- with three new keys added after the post lookup step: `updated_identifier`, `metadata_file`, `conf_score`.
 
 | Title  | Description  |
 |---|---|
@@ -30,5 +30,5 @@ This page contains the columns which are contained inside the larger dataset con
 | City | city in which the citation source is related to or published |
 | Series Number | mainly for shows which depict the season number |
 | updated_identifier  | The top three identifiers from the metadata file (if they exist) and if they have a suitable confidence score |
-| metadata | Metadata file name which is extracted from CrossRef and can be used to get additional data |
+| metadata_file | Metadata file name which is extracted from CrossRef and can be used to get additional data |
 | conf_score | Confidence scores associated with the updated identifiers |
