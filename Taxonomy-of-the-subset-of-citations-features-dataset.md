@@ -1,4 +1,4 @@
-This page contains the columns which are contained inside the subset of the citations features dataset,
+This page contains the columns which are contained inside the subset of the citations features dataset
 
 | Title  | Description  |
 |---|---|
