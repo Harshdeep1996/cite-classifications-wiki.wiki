@@ -13,8 +13,8 @@ This page contains the columns which are contained inside the larger dataset con
 | Title  |  title of the citation |
 | URL | url where the citation can be found  |
 | Series  | mainly for books which tells the series of the citation linked  |
-| Authors  | authors of the citationID   |
-| List  | list of identifiers which describe the citation |
+| Authors  | authors of the citation ID   |
+| ID_List  | list of identifiers which describe the citation |
 | Encyclopedia | encyclopedia where the citation was linked to |
 | Access | the date when the resource linked was fetched to the page |
 | Title type | the type of the item which was cited, for e.g. Phd Thesis |
