@@ -2,10 +2,9 @@ This page contains the columns which are contained inside the subset of the cita
 
 | Title  | Description  |
 |---|---|
-| id  | id of the wikipedia page associated with  |
-| citation | text of the citation for which features are there |
+| type_of_citation | type of the citation associated with |
 | page_title | title of the wikipedia page associated with |
-| total_words | total number of words in a wikipedia page |
-| ref_index | where in the page the citation occurs at, what index with respect to total number of words |
-| neighboring_words | forty words before the citation has occured in the wikipedia page |
-| neighboring_tags  | part of speech tags associated with neighboring words  |
+| Title | the title of the citation |
+| ID_list | list of identifiers which describe the citation |
+| metadata_file | Metadata file name which is extracted from CrossRef and can be used to get additional data |
+| updated_identifier  | The top three identifiers from the metadata file (if they exist) and if they have a suitable confidence score |
