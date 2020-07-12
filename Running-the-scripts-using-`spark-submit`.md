@@ -15,23 +15,10 @@ PYSPARK_PYTHON=<path-to-home-directory>/.conda/envs/nltk_env/bin/python spark-su
 spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 get_citation_keys.py
 ```
 
-## Run `get_selected_newspapers`
-1. This scripts allows you to get citations based on the top level domain (TLD) of the URL feature derived from `get_citation_keys.py` script and labels them as `newspaper` citations.
+## Run `get_content`
+1. This scripts allows you to get content for each page.
 ```
-PYSPARK_PYTHON=<path-to-python-in-environment> spark-submit --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
-```
-
-
-## Run `get_test_data`
-1. This script allows you to get a small random set of citations for testing.
-```
-spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 get_test_data.py
-```
-
-## Run `features/filter_contents`
-1. This script allows you to filter contents from a Wikipedia dump based on a file which should have the ids and citations which act as filter.
-```
-spark-submit --master yarn --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 filter_contents.py
+spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --packages com.databricks:spark-xml_2.11:0.8.0 get_content.py
 ```
 
 ## Run `features/extract_nlp_features`
@@ -44,4 +31,22 @@ PYSPARK_DRIVER_PYTHON=`which python` PYSPARK_PYTHON=<path-to-python-in-environme
 1. This script allows you to join the features you generated from the script above with any table which contains the ids and citations. This is also useful to make it more accessible by breaking down the features into separate columns.
 ```
 spark-submit --master yarn  --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2  --conf spark.executorEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.executorEnv.PYTHON_EGG_DIR="/tmp/" --conf spark.driverEnv.PYTHON_EGG_CACHE="/tmp/" --conf spark.driverEnv.PYTHON_EGG_DIR="/tmp/"  --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 get_dataset_features.py
+```
+
+## Run `get_selected_newspapers`
+1. This scripts allows you to get citations based on the top level domain (TLD) of the URL feature derived from `get_citation_keys.py` script and labels them as `newspaper` citations.
+```
+PYSPARK_PYTHON=<path-to-python-in-environment> spark-submit --master yarn --archives env_1.zip#ENV_1 get_selected_newspapers.py
+```
+
+## Run `get_test_data`
+1. This script allows you to get a small random set of citations for testing.
+```
+spark-submit --master yarn --driver-memory 32G --num-executors 20 --executor-memory 16G --executor-cores 6 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 get_test_data.py
+```
+
+## Run `features/filter_contents`
+1. This script allows you to filter contents from a Wikipedia dump based on a file which should have the ids and citations which act as filter.
+```
+spark-submit --master yarn --driver-memory 32G --num-executors 40 --executor-memory 32G --executor-cores 2 --packages com.databricks:spark-xml_2.10:0.3.5,com.databricks:spark-csv_2.10:1.5.0 filter_contents.py
 ```
