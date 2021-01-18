@@ -2,6 +2,7 @@ This page contains the columns which are contained inside the larger dataset con
 
 | Title  | Description  |
 |---|---|
+| id | ID of the page with which it is associated in Wikipedia  |
 | Type of citation  | the type of the citation for e.g. cite news, cite web  |
 | Page title | title of the page containing the citation  |
 | Revision Id | id of the revision of the page |
