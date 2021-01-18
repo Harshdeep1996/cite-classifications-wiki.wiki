@@ -1,4 +1,4 @@
-This page contains the columns which are contained inside the larger dataset containing 23.80 million citations. For each column -- the title and a description (as to what is in the column) is given below. Citations which do not have a certain column value are replaced with **null** values. A total of **30 keys** are present in the dataset -- with three new keys added after the post lookup step: `updated_identifier`, `metadata_file`, `conf_score`.
+This page contains the columns which are contained inside the larger dataset containing 29.276 million citations. For each column -- the title and a description (as to what is in the column) is given below. Citations which do not have a certain column value are replaced with **null** values. A total of **30 keys** are present in the dataset -- with three new keys added after the post lookup step: `updated_identifier`, `metadata_file`, `conf_score`.
 
 | Title  | Description  |
 |---|---|
